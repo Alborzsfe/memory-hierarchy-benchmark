@@ -1,0 +1,1 @@
+PASS: ring permutation, wraparound, corrupted ring rejection, copy

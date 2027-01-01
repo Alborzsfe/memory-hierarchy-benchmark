@@ -1,0 +1,9 @@
+cc -O3 -std=c11 -Wall -Wextra -Werror -pthread -o memprobe memprobe.c
+./memprobe selftest
+PASS: ring permutation, wraparound, corrupted ring rejection, copy
+./memprobe latency 4 1 10000 64
+mode,size_bytes,stride_bytes,pressure_mib,repeat,operations,elapsed_ns,logical_bytes,value,background_GBps
+latency,4096,64,0,1,10000,14592,0,1.459200,0.000000
+./memprobe copy 4 1 1
+mode,size_bytes,stride_bytes,pressure_mib,repeat,operations,elapsed_ns,logical_bytes,value,background_GBps
+copy,4096,8,0,1,256,11026,2097152,190.200617,0
